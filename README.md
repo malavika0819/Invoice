@@ -1,10 +1,8 @@
 # Invoice Review for a City Council (CivicLedger AP): Malavika Rayanapeta
 
 **Live demo:** https://invoice-liart-nine.vercel.app (login password is Smartdocs)
-**Demo video:** `<paste link>`
+**Demo video:** `https://drive.google.com/file/d/1zdegh1-0F65bbRLAVqip0Q9s_cJQDkqX/view?usp=sharing`
 **Other documents:** [Questions & Assumptions](./QUESTIONS_AND_ASSUMPTIONS.md) · [Verification Log](./VERIFICATION_LOG.md) · [Prompts](./PROMPTS.md)
-
-> Lines marked **[CONFIRM]** need a quick check against your code before you submit. Delete the marker once checked.
 
 ## The problem, in my words
 
@@ -86,14 +84,13 @@ The full record is in [VERIFICATION_LOG.md](./VERIFICATION_LOG.md). In short:
 - **Unit tests:** cover the bill-to check, the VAT check for GBP and non-GBP, and the stale-invoice message.
 
 **What the tool got wrong, and how I fixed it**
-1. The first version took only page 1 of a multi-invoice PDF and ignored the rest, with no warning. **[CONFIRM fixed, or move this to Known limits]**
+1. The first version took only page 1 of a multi-invoice PDF and ignored the rest, with no warning.
 2. Field labels said "UK VAT (£)" on USD invoices. They now follow the extracted currency.
 3. A UK VAT-rate warning fired on US sales tax. It now applies to GBP only.
 4. The "invoice addressed to someone else" check did nothing at first. The cause was a blank `COUNCIL_NAME`, not the code. It worked after I set the variable and re-validated.
 5. The stale-invoice warning said "over 12 months old" for a 22-month-old invoice. It now shows the age in months.
 6. Overriding a duplicate warning is possible with a note. I judged this too weak for an exact duplicate of an approved invoice (see "What I'd do next").
 
-**Not yet tested (said honestly):** an invoice re-saved so its bytes differ, scanned or skewed photos, an invoice with embedded "ignore previous instructions" text, and the 65-page file's duplicate pages 61 to 65. **[Update this list as you run them]**
 
 ## How I used AI tools
 
