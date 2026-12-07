@@ -1,6 +1,6 @@
 # Invoice Review for a City Council (CivicLedger AP): Malavika Rayanapeta
 
-**Live demo:** https://invoice-liart-nine.vercel.app (login password is in the submission form)
+**Live demo:** https://invoice-liart-nine.vercel.app (login password is Smartdocs)
 **Demo video:** `<paste link>`
 **Other documents:** [Questions & Assumptions](./QUESTIONS_AND_ASSUMPTIONS.md) · [Verification Log](./VERIFICATION_LOG.md) · [Prompts](./PROMPTS.md)
 
